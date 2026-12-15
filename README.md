@@ -12,17 +12,17 @@ Build a mobile robot that can perceive its environment, detect and track visual 
 
 ## Roadmap
 
-| Stage | Focus | Repository / evidence | Status |
+| Week | Focus | Repository / evidence | Status |
 |---|---|---|---|
-| Week 0 | Environment setup | [Setup notes](docs/week-00-environment-setup.md) | Setup documentation |
-| Week 1 | Robot Telemetry & Diagnostics CLI | [robot-telemetry-diagnostics](https://github.com/Loveleen-Bains/robot-telemetry-diagnostics) | Existing project |
-| Week 2 | Robotics fundamentals & differential-drive simulator | Planned | Not started |
-| Week 3 | ROS 2 core | Planned | Not started |
-| Week 4 | Sensors & computer vision | Planned | Not started |
-| Week 5 | Localization & mapping | Planned | Not started |
-| Week 6 | Autonomous navigation | Planned | Not started |
-| Week 7 | Target tracking & behavior | Planned | Not started |
-| Week 8 | Integration & final demo | Planned | Not started |
+| 0 | Environment setup | [Setup notes](docs/week-00-environment-setup.md) | Documented |
+| 1 | Robot Telemetry & Diagnostics CLI | [robot-telemetry-diagnostics](https://github.com/Loveleen-Bains/robot-telemetry-diagnostics) | Completed |
+| 2 | Robotics fundamentals & differential-drive simulator | Planned | Not started |
+| 3 | ROS 2 core | Planned | Not started |
+| 4 | Sensors & computer vision | Planned | Not started |
+| 5 | Localization & mapping | Planned | Not started |
+| 6 | Autonomous navigation | Planned | Not started |
+| 7 | Target tracking & behavior | Planned | Not started |
+| 8 | Integration & final demo | Planned | Not started |
 
 > Week 0 is environment preparation, not a separate coding project. Week 1 is the first implementation project: RoboDiag. The week numbers follow the learning roadmap, not repository numbering.
 
@@ -77,7 +77,7 @@ The roadmap may use Python, C++, Linux/Ubuntu, Git/GitHub, ROS 2, Gazebo, RViz, 
 
 ## Current implementation
 
-The first implementation repository is [RoboDiag — Robot Telemetry & Diagnostics CLI](https://github.com/Loveleen-Bains/robot-telemetry-diagnostics). It ingests simulated robot telemetry, validates readings, performs rule-based diagnostics, classifies robot health, and generates reports.
+The first implementation repository is [RoboDiag — Robot Telemetry & Diagnostics CLI](https://github.com/Loveleen-Bains/robot-telemetry-diagnostics). It ingests simulated robot telemetry, validates readings, performs rule-based diagnostics, classifies robot health, and generates reports. Its README records the implemented features and test results.
 
 This hub will be updated as each weekly repository is created and verified.
 
