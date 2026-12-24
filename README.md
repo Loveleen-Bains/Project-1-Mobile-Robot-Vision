@@ -60,8 +60,6 @@ Use only folders that make sense for that week's implementation. ROS 2 packages,
 - [Week 0 — Environment setup](docs/week-00-environment-setup.md)
 - [Project architecture](docs/project-architecture.md)
 - [Weekly progress log](docs/weekly-progress.md)
-- [Weekly README template](templates/weekly-README-template.md)
-- [Git & repository workflow](docs/git-workflow.md)
 
 ## Tools and technologies
 
