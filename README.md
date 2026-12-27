@@ -16,7 +16,7 @@ Build a mobile robot that can perceive its environment, detect and track visual 
 |---|---|---|---|
 | 0 | Environment setup | [Setup notes](docs/week-00-environment-setup.md) | Documented |
 | 1 | Robot Telemetry & Diagnostics CLI | [robot-telemetry-diagnostics](https://github.com/Loveleen-Bains/robot-telemetry-diagnostics) | Completed |
-| 2 | Robotics fundamentals & differential-drive simulator | Planned | Not started |
+| 2 | Robotics fundamentals & differential-drive simulator | [Project 1 — Week 2 Robotics Fundamentals](https://github.com/Loveleen-Bains/Project-1-Week-2-Robotics-Fundamentals) | In progress |
 | 3 | ROS 2 core | Planned | Not started |
 | 4 | Sensors & computer vision | Planned | Not started |
 | 5 | Localization & mapping | Planned | Not started |
@@ -77,6 +77,8 @@ The roadmap may use Python, C++, Linux/Ubuntu, Git/GitHub, ROS 2, Gazebo, RViz, 
 ## Current implementation
 
 The first implementation repository is [RoboDiag — Robot Telemetry & Diagnostics CLI](https://github.com/Loveleen-Bains/robot-telemetry-diagnostics). It ingests simulated robot telemetry, validates readings, performs rule-based diagnostics, classifies robot health, and generates reports. Its README records the implemented features and test results.
+
+Week 2 now has a dedicated [Robotics Fundamentals & Differential-Drive Simulator repository](https://github.com/Loveleen-Bains/Project-1-Week-2-Robotics-Fundamentals). Its initial repository foundation, roadmap images, vector implementations, and matrix implementations have been pushed. The remaining Week 2 topics and simulator work are still in progress.
 
 This hub will be updated as each weekly repository is created and verified.
 
