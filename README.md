@@ -14,7 +14,7 @@ Build a mobile robot that can perceive its environment, detect and track visual 
 
 | Week | Focus | Repository / evidence | Status |
 |---|---|---|---|
-| 0 | Environment setup | [Setup notes](docs/week-00-environment-setup.md) | Documented |
+| 0 | Robotics development environment setup | [Setup summary & verification](docs/week-00-environment-setup.md) | Completed |
 | 1 | Robot Telemetry & Diagnostics CLI | [robot-telemetry-diagnostics](https://github.com/Loveleen-Bains/robot-telemetry-diagnostics) | Completed |
 | 2 | Robotics fundamentals & differential-drive simulator | [Project 1 — Week 2 Robotics Fundamentals](https://github.com/Loveleen-Bains/Project-1-Week-2-Robotics-Fundamentals) | In progress |
 | 3 | ROS 2 core | Planned | Not started |
@@ -26,6 +26,26 @@ Build a mobile robot that can perceive its environment, detect and track visual 
 
 > Week 0 is environment preparation, not a separate coding project. Week 1 is the first implementation project: RoboDiag. The week numbers follow the learning roadmap, not repository numbering.
 
+## Week 0 — Robotics Development Environment Setup
+
+The development environment was prepared and checked before the implementation weeks began. The setup uses Windows as the host, WSL2 as the Linux layer, and Ubuntu 26.04 LTS (Resolute) as the development distribution.
+
+| Component | Configured environment |
+|---|---|
+| Host OS | Windows |
+| Linux environment | WSL2 — version 2.7.14.0 |
+| Ubuntu | 26.04 LTS — Resolute |
+| Kernel | 6.18.33.2-2 |
+| Architecture | x86_64 / amd64 |
+| GPU | NVIDIA GeForce RTX 4050 Laptop GPU |
+| NVIDIA driver | 581.86 |
+| CUDA | 13.0 |
+
+The core robotics toolchain includes ROS 2 Lyrical, Gazebo Sim 10.5.0, RViz2, colcon 0.20.0, Git/GitHub, Python, C/C++, and VS Code. The report records the validation checks used, including `ros2 doctor --report`, `gz sim --version`, RViz2 launch validation, and `colcon version-check`.
+
+See the [Week 0 environment setup record](docs/week-00-environment-setup.md) for the complete configuration and verification checklist. The formatted two-page report can also be kept in `docs/reports/` as a downloadable project artifact; screenshots are optional supporting evidence rather than a replacement for the report.
+
+---
 ## Workflow
 
 1. Learn the concepts required for the week's objective.
