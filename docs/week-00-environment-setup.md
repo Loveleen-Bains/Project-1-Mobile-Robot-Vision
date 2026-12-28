@@ -1,61 +1,70 @@
-# Week 0 — Environment Setup
+# Week 0 — Robotics Development Environment Setup
 
-**Purpose:** Prepare and verify the development environment required for Project 1: Mobile Robot with Vision Tracking.
+**Status:** Complete  
+**Purpose:** Prepare and verify the development environment required for Project 1: Mobile Robot With Vision Tracking.
 
-Week 0 is an environment-preparation stage, not a separate implementation repository. Record what was installed and how the environment was checked so the setup can be reproduced.
+Week 0 established the software foundation for subsequent robotics development, simulation, visualization and project work.
 
-## Environment checklist
+## 1. System environment
 
-Fill in only tools actually installed and verified.
+| Component | Configured environment |
+|---|---|
+| Host OS | Windows |
+| Linux environment | WSL2 |
+| WSL version | 2.7.14.0 |
+| Kernel | 6.18.33.2-2 |
+| Ubuntu | 26.04 LTS — Resolute |
+| Architecture | x86_64 / amd64 |
+| GPU | NVIDIA GeForce RTX 4050 Laptop GPU |
+| NVIDIA driver | 581.86 |
+| CUDA | 13.0 |
 
-| Area | Tool / component | Version / notes | Verified |
-|---|---|---|---|
-| Operating system | Ubuntu / WSL2 | Add exact distribution and version | [ ] |
-| Programming | Python | Add `python3 --version` output | [ ] |
-| Programming | C/C++ compiler | Add compiler and version | [ ] |
-| Robotics middleware | ROS 2 | Add distribution and version | [ ] |
-| Simulation | Gazebo | Add version | [ ] |
-| Visualization | RViz | Add version | [ ] |
-| Development | VS Code | Add version / relevant extensions | [ ] |
-| Version control | Git | Add `git --version` output | [ ] |
-| Build tools | colcon | Add version | [ ] |
+## 2. Core robotics toolchain
 
-## Verification commands
+| Tool | Version / setup | Validation recorded in the report |
+|---|---|---|
+| ROS 2 | Lyrical | `ros2 doctor --report` |
+| Gazebo Sim | 10.5.0 | `gz sim --version` |
+| RViz2 | Installed with ROS 2 desktop | RViz2 launches successfully |
+| colcon | 0.20.0 | `colcon version-check` |
+| Git / GitHub | Installed | Repository workflow ready |
+| Python | Installed | Development environment ready |
+| C/C++ | Installed | Development environment ready |
+| VS Code | Installed | Editor ready |
 
-Run the commands that apply to the installed environment:
+## 3. Week 0 outcome
+
+A robotics development environment was established using Windows and WSL2 with Ubuntu 26.04 LTS. The report records the available ROS 2, Gazebo, RViz2 and colcon toolchain, along with Python, C/C++, Git/GitHub and VS Code.
+
+The environment is prepared to support the learning and implementation work in the following project weeks. This records the setup state described in the Week 0 report; it does not imply that every later robotics feature or GPU-accelerated workflow has been implemented.
+
+## 4. Supporting report
+
+The original two-page Week 0 report contains the formatted system-environment and toolchain tables and the Week 0 completion summary. Keep that report in `docs/reports/` as a downloadable DOCX (and optionally PDF). The README uses this concise summary so visitors can understand the setup without opening a document or scrolling through full-page screenshots.
+
+## 5. Reproduction and verification commands
+
+Use these commands when rechecking the environment:
 
 ```bash
 uname -a
 python3 --version
 git --version
-ros2 --version
+ros2 doctor --report
 gz sim --version
-rviz2 --help
+rviz2
 colcon version-check
 ```
 
-If a command is unavailable in the current shell, mark it *not verified* rather than assuming it works.
+Not every command is expected to produce the same output on other machines. Versions above describe the configuration recorded in this project's Week 0 report.
 
-## Record
+## 6. Completion checklist
 
-- Operating system and distribution
-- Installed tool versions
-- Installation and configuration issues
-- Verification commands and successful outputs
-- Relevant environment configuration (never secrets)
-- Official installation guides used
+- [x] Windows + WSL2 development environment prepared
+- [x] Ubuntu distribution and system configuration recorded
+- [x] ROS 2 and Gazebo versions recorded
+- [x] RViz2 launch validation recorded
+- [x] colcon, Git/GitHub, Python and C/C++ available
+- [x] VS Code installed and ready
 
-## Do not upload
-
-Virtual environments, installers, OS images, package caches, private keys, access tokens, passwords, personal machine paths, or secret-bearing `.env` files.
-
-## Completion criteria
-
-- [ ] Required tools installed
-- [ ] Version commands checked
-- [ ] ROS 2 environment sourced successfully (if installed)
-- [ ] Gazebo and RViz launch checks completed (if installed)
-- [ ] Git identity and GitHub remote workflow tested
-- [ ] Issues and fixes documented
-
-**Status:** Template. Add actual versions and verification results as confirmed.
+**Week 0 — Complete.**
